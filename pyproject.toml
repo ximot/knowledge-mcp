@@ -28,9 +28,7 @@ dependencies = [
     "qdrant-client>=1.17.0",
     "httpx>=0.25.0",
     "pydantic>=2.0.0",
-    "anyio>=4.0.0",
     "uvicorn>=0.30.0",
-    "aiofiles>=23.0.0",
 ]
 
 [project.optional-dependencies]
